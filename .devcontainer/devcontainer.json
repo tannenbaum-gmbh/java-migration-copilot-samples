@@ -1,5 +1,5 @@
 {
-    "image": "mcr.microsoft.com/devcontainers/java:1-21-bullseye",
+    "image": "mcr.microsoft.com/devcontainers/dotnet:1-8.0-bullseye",
     "features": {
       "ghcr.io/devcontainers/features/azure-cli:latest": {
         "extensions": "containerapp rdbms-connect serviceconnector-passwordless"
